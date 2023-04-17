@@ -3,4 +3,4 @@ The HerbsJS Core Working Group is a regular gathering of the core developers of 
 
 ## Previous Sessions
 
-[[2023-03-24]] - Inaugural Meeting
+[[2023-03-24|CWG-2023-03-24]] - Inaugural Meeting
