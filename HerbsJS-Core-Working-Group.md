@@ -11,3 +11,7 @@ Anyone is welcome to attend the HerbsJS Core Working Group meetings. The meeting
 
 [[2023-04-18|CWG-2023-04-18]] - Whatsapp, Versioning, Beta
 
+[[2023-05-16|CWG-2023-05-16]] - Beta, New Example Project, Discussions 
+
+
+
